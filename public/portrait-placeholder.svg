@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="Portrait placeholder for Abizera Dieu Merci Amen">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141820"/>
+      <stop offset="100%" stop-color="#0b0d12"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2d8cff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#2d8cff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#grid)"/>
+  <circle cx="620" cy="180" r="260" fill="url(#accent)"/>
+  <circle cx="400" cy="420" r="170" fill="none" stroke="#2d8cff" stroke-opacity="0.25" stroke-width="1"/>
+  <circle cx="400" cy="420" r="169" fill="#1a1f2a"/>
+  <path d="M400 290c-52 0-94 42-94 94s42 94 94 94 94-42 94-94-42-94-94-94zm0 240c-90 0-168 46-210 116v114h420V646c-42-70-120-116-210-116z" fill="#232a36"/>
+  <rect x="60" y="820" width="220" height="1" fill="#2d8cff" fill-opacity="0.6"/>
+  <text x="60" y="865" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#a3a7b0" letter-spacing="6">PORTRAIT</text>
+  <text x="60" y="900" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#f5f5f2" letter-spacing="2">ABIZERA DIEU MERCI</text>
+  <text x="60" y="935" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#2d8cff" letter-spacing="2">AMEN</text>
+  <text x="640" y="80" font-family="Arial, Helvetica, sans-serif" font-size="72" fill="#ffffff" fill-opacity="0.03" font-weight="700">ADMA</text>
+  <text x="610" y="150" font-family="Arial, Helvetica, sans-serif" font-size="72" fill="#2d8cff" fill-opacity="0.06" font-weight="700">PRO</text>
+</svg>
