@@ -1,23 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="ADMA PRO - Abizera Dieu Merci Amen">
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="ADMA PRO — Abizera Dieu Merci Amen, Creative Technologist">
   <defs>
-    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0b0c10"/>
-      <stop offset="100%" stop-color="#121621"/>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#07090d;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#111826;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#2d8cff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7db7ff;stop-opacity:1" />
     </linearGradient>
   </defs>
-  <rect width="1200" height="630" fill="url(#g1)"/>
-  <g stroke="#ffffff" stroke-opacity="0.04" stroke-width="1">
-    <path d="M0 90h1200M0 180h1200M0 270h1200M0 360h1200M0 450h1200M0 540h1200"/>
-    <path d="M120 0v630M240 0v630M360 0v630M480 0v630M600 0v630M720 0v630M840 0v630M960 0v630M1080 0v630"/>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g stroke="#ffffff" stroke-opacity="0.06" stroke-width="1">
+    <line x1="80" y1="0" x2="80" y2="630"/>
+    <line x1="1120" y1="0" x2="1120" y2="630"/>
+    <line x1="0" y1="90" x2="1200" y2="90"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
   </g>
-  <circle cx="980" cy="200" r="220" fill="#2d8cff" fill-opacity="0.08"/>
-  <circle cx="980" cy="200" r="160" fill="none" stroke="#2d8cff" stroke-opacity="0.2"/>
-  <rect x="90" y="120" width="64" height="3" fill="#2d8cff"/>
-  <text x="90" y="175" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#2d8cff" letter-spacing="10">CREATIVE TECHNOLOGIST</text>
-  <text x="86" y="290" font-family="Arial, Helvetica, sans-serif" font-size="112" fill="#f5f5f2" font-weight="700" letter-spacing="6">ADMA</text>
-  <text x="430" y="290" font-family="Arial, Helvetica, sans-serif" font-size="112" fill="#2d8cff" font-weight="700" letter-spacing="6">PRO</text>
-  <text x="90" y="365" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#d7dbe2" letter-spacing="1">Abizera Dieu Merci Amen</text>
-  <text x="90" y="420" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#9aa1ad">Technology · Design · Digital Media</text>
-  <text x="90" y="540" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#6f7682" letter-spacing="3">RWANDA  ·  ADMAPRO.DEV</text>
-  <rect x="90" y="470" width="520" height="1" fill="#ffffff" fill-opacity="0.1"/>
+  <circle cx="980" cy="180" r="220" fill="#2d8cff" fill-opacity="0.10"/>
+  <circle cx="980" cy="180" r="150" fill="none" stroke="#2d8cff" stroke-opacity="0.25" stroke-width="1"/>
+  <rect x="80" y="280" width="84" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="80" y="250" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#7db7ff" letter-spacing="10">ADMA PRO</text>
+  <text x="80" y="360" font-family="Georgia, 'Times New Roman', serif" font-size="72" fill="#f5f7fa" letter-spacing="1">Abizera Dieu Merci Amen</text>
+  <text x="80" y="420" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#a7b0bf" letter-spacing="2">Creative Technologist  ·  Software  ·  Design  ·  Media</text>
+  <text x="80" y="500" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#7b8596" letter-spacing="3">RWANDA  ·  ADMAPRO.VERCEL.APP</text>
+  <text x="1040" y="500" font-family="Arial, Helvetica, sans-serif" font-size="64" fill="#2d8cff" fill-opacity="0.35" font-weight="700" text-anchor="end">AP</text>
 </svg>

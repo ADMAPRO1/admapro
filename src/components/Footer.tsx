@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import { Github, ArrowUpRight } from "@/components/icons";
 import { site } from "@/lib/site";
 
@@ -77,10 +77,11 @@ export function Footer() {
 
         <div className="divider-line mt-12 mb-6" />
         <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-[0.8rem] text-muted/70">
-          <p>© 2026 {site.name} · {site.fullName}. All rights reserved.</p>
+          <p>┬⌐ 2026 {site.name} ┬╖ {site.fullName}. All rights reserved.</p>
           <p className="tracking-wide">Built with purpose in Rwanda.</p>
         </div>
       </div>
     </footer>
   );
 }
+

@@ -1,6 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Reveal } from "@/components/Reveal";
-import { projects } from "@/lib/site";
+import { projects, site } from "@/lib/site";
 import { ProjectCard } from "@/components/ProjectCard";
 
 export const metadata: Metadata = {
@@ -9,10 +9,19 @@ export const metadata: Metadata = {
     "Software development projects by Abizera Dieu Merci Amen (ADMA PRO), including web applications, system concepts, and practical digital solutions built in Rwanda.",
   alternates: { canonical: "/projects" },
   openGraph: {
+    type: "website",
+    title: "Projects & Development Portfolio | ADMA PRO",
+    description:
+      "Explore software projects and development work by ADMA PRO (Abizera Dieu Merci Amen), from live systems to concepts in development.",
+    url: "/projects",
+    images: [{ url: site.ogImage, width: 1200, height: 630, alt: "ADMA PRO projects portfolio" }],
+  },
+  twitter: {
+    card: "summary_large_image",
     title: "Projects & Development Portfolio | ADMA PRO",
     description:
       "Explore software projects and development work by ADMA PRO (Abizera Dieu Merci Amen).",
-    url: "/projects",
+    images: [site.ogImage],
   },
 };
 
@@ -32,7 +41,7 @@ export default function ProjectsPage() {
             Building software that solves real problems.
           </h1>
           <p className="mt-8 max-w-[720px] text-[1.08rem] leading-8 text-muted">
-            A collection of projects I&apos;ve built and concepts I&apos;m developing — from
+            A collection of projects I&apos;ve built and concepts I&apos;m developing ΓÇö from
             web applications to system designs. Each project reflects my approach:
             understand the problem, build with care, and keep improving.
           </p>

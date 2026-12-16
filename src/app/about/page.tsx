@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Reveal } from "@/components/Reveal";
@@ -8,13 +8,29 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About Abizera Dieu Merci Amen",
   description:
-    "Learn about Abizera Dieu Merci Amen (ADMA PRO), a multidisciplinary creative technologist from Rwanda working across software development, graphic design, video editing, and digital content.",
+    "Learn about Abizera Dieu Merci Amen (ADMA PRO), a creative technologist from Rwanda working across software development, web technologies, graphic design, video editing, and digital content creation.",
   alternates: { canonical: "/about" },
   openGraph: {
+    type: "profile",
     title: "About Abizera Dieu Merci Amen | ADMA PRO",
     description:
-      "The person behind ADMA PRO — a creative technologist from Rwanda building at the intersection of technology, design, and digital media.",
+      "The person behind ADMA PRO — a creative technologist from Rwanda building at the intersection of software, design, and digital media.",
     url: "/about",
+    images: [
+      {
+        url: site.ogImage,
+        width: 1200,
+        height: 630,
+        alt: "ADMA PRO — Abizera Dieu Merci Amen",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "About Abizera Dieu Merci Amen | ADMA PRO",
+    description:
+      "The person behind ADMA PRO — a creative technologist from Rwanda building at the intersection of software, design, and digital media.",
+    images: [site.ogImage],
   },
 };
 
@@ -37,7 +53,7 @@ const focusAreas = [
   {
     icon: Target,
     title: "Direction",
-    text: "I’m focused on growing as a multidisciplinary professional, building useful digital products, and contributing to projects that bring real value to people and businesses.",
+    text: "I'm focused on growing as a multidisciplinary professional, building useful digital products, and contributing to projects that bring real value to people and businesses.",
   },
 ];
 
@@ -49,6 +65,17 @@ const values = [
 ];
 
 export default function AboutPage() {
+  const profilePageJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "@id": `${site.url}/about#profilepage`,
+    url: `${site.url}/about`,
+    name: `About ${site.fullName} (${site.name})`,
+    description:
+      "Profile page for Abizera Dieu Merci Amen (ADMA PRO), a creative technologist from Rwanda.",
+    mainEntity: { "@id": `${site.url}/#person` },
+  };
+
   return (
     <>
       <section className="border-b border-line relative overflow-hidden grain">
@@ -76,8 +103,8 @@ export default function AboutPage() {
               <div className="absolute -top-3 -left-3 h-10 w-10 border-t-2 border-l-2 border-accent" aria-hidden="true" />
               <div className="relative aspect-[4/5] overflow-hidden bg-bg-elev border border-line">
                 <Image
-                  src="/portrait-placeholder.svg"
-                  alt="Portrait placeholder for Abizera Dieu Merci Amen"
+                  src={site.portrait}
+                  alt={`Portrait of ${site.fullName} (${site.name}), Creative Technologist`}
                   fill
                   className="object-cover"
                   sizes="(max-width: 1024px) 90vw, 40vw"
@@ -196,6 +223,10 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(profilePageJsonLd) }}
+      />
     </>
   );
 }

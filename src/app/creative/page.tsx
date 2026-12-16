@@ -1,7 +1,8 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { Reveal } from "@/components/Reveal";
 import { ArrowRight, Palette, Film, PenTool, Music2, Camera } from "@/components/icons";
+import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Creative Portfolio",
@@ -9,10 +10,19 @@ export const metadata: Metadata = {
     "Creative work by Abizera Dieu Merci Amen (ADMA PRO) across graphic design, video editing, content creation, and audio/media interests.",
   alternates: { canonical: "/creative" },
   openGraph: {
+    type: "website",
+    title: "Creative Portfolio | ADMA PRO",
+    description:
+      "Graphic design, video editing, content creation, and creative media by ADMA PRO (Abizera Dieu Merci Amen).",
+    url: "/creative",
+    images: [{ url: site.ogImage, width: 1200, height: 630, alt: "ADMA PRO creative portfolio" }],
+  },
+  twitter: {
+    card: "summary_large_image",
     title: "Creative Portfolio | ADMA PRO",
     description:
       "Graphic design, video editing, content creation, and creative media by ADMA PRO.",
-    url: "/creative",
+    images: [site.ogImage],
   },
 };
 
@@ -28,7 +38,7 @@ const categories = [
     icon: Film,
     name: "Video Editing",
     description:
-      "Edited video content for promotions, social media, and storytelling — with attention to pacing, mood, and message.",
+      "Edited video content for promotions, social media, and storytelling ΓÇö with attention to pacing, mood, and message.",
     items: ["Promotional videos", "Social media edits", "Creative video projects", "Visual storytelling"],
   },
   {
@@ -42,7 +52,7 @@ const categories = [
     icon: Music2,
     name: "Audio & Performance",
     description:
-      "A creative outlet through sound — from DJ performance and mixing to sound engineering interests and drumming.",
+      "A creative outlet through sound ΓÇö from DJ performance and mixing to sound engineering interests and drumming.",
     items: ["DJ performances", "Music mixing", "Sound engineering interests", "Drumming"],
   },
 ];
@@ -143,7 +153,7 @@ export default function CreativePage() {
           </div>
 
           <p className="mt-8 text-[0.82rem] text-muted/70">
-            Note: This gallery uses labeled placeholders. Only real, documented work will be added — no fabricated client projects.
+            Note: This gallery uses labeled placeholders. Only real, documented work will be added ΓÇö no fabricated client projects.
           </p>
         </div>
       </section>

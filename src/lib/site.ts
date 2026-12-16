@@ -1,3 +1,16 @@
+﻿export function getSiteUrl() {
+  const envUrl =
+    process.env.NEXT_PUBLIC_SITE_URL ||
+    process.env.SITE_URL ||
+    (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : undefined) ||
+    "https://admapro.vercel.app";
+
+  const normalized = envUrl.startsWith("http") ? envUrl : `https://${envUrl}`;
+  return normalized.replace(/\/+$/, "");
+}
+
+export const siteUrl = getSiteUrl();
+
 export const site = {
   name: "ADMA PRO",
   fullName: "Abizera Dieu Merci Amen",
@@ -5,19 +18,21 @@ export const site = {
   title: "Creative Technologist",
   tagline: "Technology Meets Creativity.",
   description:
-    "I'm Abizera Dieu Merci Amen, a multidisciplinary creative technologist passionate about building digital experiences, developing software, designing visual identities, and creating meaningful digital content.",
+    "ADMA PRO is the professional portfolio of Abizera Dieu Merci Amen, a creative technologist from Rwanda exploring software development, web technologies, graphic design, video editing, and digital content creation.",
   location: "Rwanda",
   github: "https://github.com/ADMAPRO1",
   githubHandle: "ADMAPRO1",
-  url: "https://admapro.dev",
+  url: siteUrl,
   email: "", // TODO: add official email
   socials: {
     github: "https://github.com/ADMAPRO1",
-    linkedin: "", // TODO: add LinkedIn URL
-    instagram: "", // TODO: add Instagram URL
-    youtube: "", // TODO: add YouTube URL
-    facebook: "", // TODO: add Facebook URL
+    linkedin: "", // TODO: add verified LinkedIn URL
+    instagram: "", // TODO: add verified Instagram URL
+    youtube: "", // TODO: add verified YouTube URL
+    facebook: "", // TODO: add verified Facebook URL
   },
+  ogImage: "/og-image.svg",
+  portrait: "/portrait-placeholder.svg",
   keywords: [
     "ADMA PRO",
     "Abizera Dieu Merci Amen",
@@ -33,6 +48,8 @@ export const site = {
     "Software Developer Rwanda",
   ],
 } as const;
+
+export const sameAsLinks: string[] = Object.values(site.socials).filter((value) => value.length > 0);
 
 export type Project = {
   slug: string;
@@ -237,3 +254,4 @@ export const services = [
     status: "In Development",
   },
 ];
+

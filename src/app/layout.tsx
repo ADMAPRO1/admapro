@@ -1,7 +1,7 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import { site } from "@/lib/site";
+import { site, sameAsLinks } from "@/lib/site";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { BackgroundFX } from "@/components/BackgroundFX";
@@ -19,7 +19,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} — ${site.fullName} | Creative Technologist in Rwanda`,
+    default: `${site.name} | ${site.fullName} — Creative Technologist`,
     template: `%s | ${site.name}`,
   },
   description: site.description,
@@ -33,13 +33,13 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: site.url,
+    url: "/",
     siteName: site.name,
-    title: `${site.name} — ${site.fullName} | Creative Technologist`,
+    title: `${site.name} | ${site.fullName} — Creative Technologist`,
     description: site.description,
     images: [
       {
-        url: "/og-image.svg",
+        url: site.ogImage,
         width: 1200,
         height: 630,
         alt: "ADMA PRO — Abizera Dieu Merci Amen, Creative Technologist",
@@ -48,9 +48,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${site.name} — ${site.fullName}`,
+    title: `${site.name} | ${site.fullName}`,
     description: site.description,
-    images: ["/og-image.svg"],
+    images: [site.ogImage],
   },
   robots: {
     index: true,
@@ -64,8 +64,7 @@ export const metadata: Metadata = {
     },
   },
   verification: {
-    // Add your Google Search Console verification code here:
-    // google: "your-google-verification-code",
+    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || undefined,
   },
   category: "technology",
 };
@@ -80,24 +79,26 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     givenName: "Abizera Dieu Merci",
     familyName: "Amen",
     jobTitle: "Creative Technologist",
-    description: site.description,
+    description:
+      "A multidisciplinary creative technologist interested in software development, web technologies, graphic design, video editing and digital content creation.",
     url: site.url,
-    image: `${site.url}/portrait-placeholder.svg`,
+    image: `${site.url}${site.portrait}`,
     address: {
       "@type": "PostalAddress",
       addressCountry: "RW",
-      addressLocality: "Rwanda",
+      addressLocality: site.location,
     },
-    sameAs: [site.github],
+    sameAs: sameAsLinks,
     knowsAbout: [
-      "Web Development",
       "Software Development",
+      "Web Development",
       "Graphic Design",
       "Video Editing",
-      "Content Creation",
+      "Digital Content Creation",
+      "JavaScript",
+      "TypeScript",
       "PHP",
       "MySQL",
-      "JavaScript",
       "HTML",
       "CSS",
     ],
@@ -109,19 +110,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     "@id": `${site.url}/#website`,
     url: site.url,
     name: site.name,
-    alternateName: `${site.name} - ${site.fullName} Portfolio`,
+    alternateName: `${site.name} — ${site.fullName} Portfolio`,
     description: site.description,
     publisher: { "@id": `${site.url}/#person` },
     inLanguage: "en",
-  };
-
-  const profilePageJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "ProfilePage",
-    "@id": `${site.url}/about/#profilepage`,
-    url: `${site.url}/about`,
-    name: `About ${site.fullName} (${site.name})`,
-    mainEntity: { "@id": `${site.url}/#person` },
   };
 
   return (
@@ -146,10 +138,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(profilePageJsonLd) }}
         />
       </body>
     </html>

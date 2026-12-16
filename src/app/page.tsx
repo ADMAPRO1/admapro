@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, ArrowUpRight, Code2, Palette, Film, Music2 } from "@/components/icons";
 import { site, projects, disciplines } from "@/lib/site";
@@ -26,7 +26,7 @@ export default function Home() {
             <div className="lg:col-span-7">
               <p className="section-label fade-up">
                 <span>{site.name}</span>
-                <span className="text-muted/50">·</span>
+                <span className="text-muted/50">┬╖</span>
                 <span className="text-muted normal-case tracking-normal font-medium">
                   {site.location}
                 </span>
@@ -86,8 +86,8 @@ export default function Home() {
                 </div>
                 <div className="relative aspect-[4/5] overflow-hidden bg-bg-elev">
                   <Image
-                    src="/portrait-placeholder.svg"
-                    alt="Portrait placeholder for Abizera Dieu Merci Amen (ADMA PRO)"
+                    src={site.portrait}
+                    alt={`Portrait of ${site.fullName} (${site.name}), Creative Technologist` }
                     fill
                     priority
                     className="portrait-img object-cover"
@@ -120,7 +120,7 @@ export default function Home() {
             <p className="text-[1.05rem] leading-8 text-muted">
               I&apos;m a creative technologist based in Rwanda, driven by the belief that
               technology and design are stronger together. My work spans software
-              development, visual design, and digital media — each discipline
+              development, visual design, and digital media ΓÇö each discipline
               informing the other.
             </p>
             <p className="mt-5 text-[1.05rem] leading-8 text-muted">
@@ -263,7 +263,7 @@ export default function Home() {
                 </h2>
                 <p className="section-lead">
                   Whether you need a website, a visual identity, video content, or a
-                  digital product — I&apos;m open to meaningful projects and collaborations.
+                  digital product ΓÇö I&apos;m open to meaningful projects and collaborations.
                 </p>
                 <div className="mt-10 flex flex-wrap gap-4">
                   <Link href="/contact" className="btn-primary">
@@ -286,3 +286,6 @@ export default function Home() {
     </>
   );
 }
+
+
+

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Reveal } from "@/components/Reveal";
 import { Github, ArrowUpRight, MapPin, Clock } from "@/components/icons";
 import { site } from "@/lib/site";
@@ -10,10 +10,19 @@ export const metadata: Metadata = {
     "Get in touch with Abizera Dieu Merci Amen (ADMA PRO) for web development, design, video editing, or collaboration opportunities.",
   alternates: { canonical: "/contact" },
   openGraph: {
+    type: "website",
     title: "Contact | ADMA PRO",
     description:
       "Connect with ADMA PRO (Abizera Dieu Merci Amen) for projects and collaborations.",
     url: "/contact",
+    images: [{ url: site.ogImage, width: 1200, height: 630, alt: "Contact ADMA PRO" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Contact | ADMA PRO",
+    description:
+      "Connect with ADMA PRO (Abizera Dieu Merci Amen) for projects and collaborations.",
+    images: [site.ogImage],
   },
 };
 
@@ -31,7 +40,7 @@ export default function ContactPage() {
           </h1>
           <p className="mt-8 max-w-[720px] text-[1.08rem] leading-8 text-muted">
             Whether you have a project in mind, need a creative service, or just want to
-            connect — I&apos;d be glad to hear from you. Share the details and I&apos;ll respond
+            connect ΓÇö I&apos;d be glad to hear from you. Share the details and I&apos;ll respond
             as soon as I can.
           </p>
           </Reveal>

@@ -1,8 +1,8 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { Reveal } from "@/components/Reveal";
 import { ArrowRight, CheckCircle2, Clock } from "@/components/icons";
-import { services } from "@/lib/site";
+import { services, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Services",
@@ -10,10 +10,19 @@ export const metadata: Metadata = {
     "Services offered by ADMA PRO (Abizera Dieu Merci Amen): website development, frontend implementation, graphic design, video editing, content creation, and digital branding.",
   alternates: { canonical: "/services" },
   openGraph: {
+    type: "website",
     title: "Services | ADMA PRO",
     description:
       "Professional digital services by ADMA PRO — web development, design, video, and content.",
     url: "/services",
+    images: [{ url: site.ogImage, width: 1200, height: 630, alt: "ADMA PRO services" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Services | ADMA PRO",
+    description:
+      "Professional digital services by ADMA PRO — web development, design, video, and content.",
+    images: [site.ogImage],
   },
 };
 
