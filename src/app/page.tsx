@@ -70,8 +70,22 @@ export default function Home() {
                 >
                   GitHub <ArrowUpRight size={14} aria-hidden="true" />
                 </a>
-                <span className="text-muted/40">LinkedIn (soon)</span>
-                <span className="text-muted/40">Instagram (soon)</span>
+                <a
+                  href={site.socials.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 hover:text-fg transition-colors"
+                >
+                  LinkedIn <ArrowUpRight size={14} aria-hidden="true" />
+                </a>
+                <a
+                  href={site.socials.instagram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 hover:text-fg transition-colors"
+                >
+                  Instagram <ArrowUpRight size={14} aria-hidden="true" />
+                </a>
               </div>
             </div>
 

@@ -62,11 +62,27 @@ export function Footer() {
                   <ArrowUpRight size={14} className="opacity-60" aria-hidden="true" />
                 </a>
               </li>
-              <li className="text-[0.92rem] text-muted/60">
-                LinkedIn <span className="text-xs">(coming soon)</span>
+              <li>
+                <a
+                  href={site.socials.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 text-[0.92rem] text-muted hover:text-fg transition-colors"
+                >
+                  LinkedIn
+                  <ArrowUpRight size={14} className="opacity-60" aria-hidden="true" />
+                </a>
               </li>
-              <li className="text-[0.92rem] text-muted/60">
-                Instagram <span className="text-xs">(coming soon)</span>
+              <li>
+                <a
+                  href={site.socials.instagram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 text-[0.92rem] text-muted hover:text-fg transition-colors"
+                >
+                  Instagram
+                  <ArrowUpRight size={14} className="opacity-60" aria-hidden="true" />
+                </a>
               </li>
               <li className="text-[0.92rem] text-muted/60">
                 YouTube <span className="text-xs">(coming soon)</span>

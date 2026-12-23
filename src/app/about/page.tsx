@@ -103,7 +103,7 @@ export default function AboutPage() {
               <div className="absolute -top-3 -left-3 h-10 w-10 border-t-2 border-l-2 border-accent" aria-hidden="true" />
               <div className="relative aspect-[4/5] overflow-hidden bg-bg-elev border border-line">
                 <Image
-                  src={site.portrait}
+                  src={site.portraitAbout}
                   alt={`Portrait of ${site.fullName} (${site.name}), Creative Technologist`}
                   fill
                   className="object-cover"

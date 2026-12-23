@@ -102,11 +102,25 @@ export default function ContactPage() {
               <ul className="space-y-3 text-[0.9rem] text-muted">
                 <li className="flex items-center justify-between gap-4 py-2 border-b border-line/60">
                   <span>LinkedIn</span>
-                  <span className="text-muted/50 text-[0.8rem]">Coming soon</span>
+                  <a
+                    href={site.socials.linkedin}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 text-muted hover:text-accent transition-colors text-[0.8rem]"
+                  >
+                    admapro <ArrowUpRight size={14} aria-hidden="true" />
+                  </a>
                 </li>
                 <li className="flex items-center justify-between gap-4 py-2 border-b border-line/60">
                   <span>Instagram</span>
-                  <span className="text-muted/50 text-[0.8rem]">Coming soon</span>
+                  <a
+                    href={site.socials.instagram}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 text-muted hover:text-accent transition-colors text-[0.8rem]"
+                  >
+                    @m3rci.01 <ArrowUpRight size={14} aria-hidden="true" />
+                  </a>
                 </li>
                 <li className="flex items-center justify-between gap-4 py-2 border-b border-line/60">
                   <span>YouTube</span>
@@ -114,7 +128,12 @@ export default function ContactPage() {
                 </li>
                 <li className="flex items-center justify-between gap-4 py-2">
                   <span>Email</span>
-                  <span className="text-muted/50 text-[0.8rem]">To be added</span>
+                  <a
+                    href={`mailto:${site.email}`}
+                    className="inline-flex items-center gap-2 text-muted hover:text-accent transition-colors text-[0.8rem]"
+                  >
+                    {site.email}
+                  </a>
                 </li>
               </ul>
               <p className="mt-5 text-[0.78rem] text-muted/60 leading-6">

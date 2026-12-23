@@ -23,16 +23,17 @@ export const site = {
   github: "https://github.com/ADMAPRO1",
   githubHandle: "ADMAPRO1",
   url: siteUrl,
-  email: "", // TODO: add official email
+  email: "abizeradieu1106@gmail.com",
   socials: {
     github: "https://github.com/ADMAPRO1",
-    linkedin: "", // TODO: add verified LinkedIn URL
-    instagram: "", // TODO: add verified Instagram URL
+    linkedin: "https://www.linkedin.com/in/admapro",
+    instagram: "https://www.instagram.com/m3rci.01/",
     youtube: "", // TODO: add verified YouTube URL
     facebook: "", // TODO: add verified Facebook URL
   },
   ogImage: "/og-image.svg",
-  portrait: "/portrait-placeholder.svg",
+  portrait: "/images/adma-pro-portrait-hero.jpeg",
+  portraitAbout: "/images/adma-pro-portrait-about.jpeg",
   keywords: [
     "ADMA PRO",
     "Abizera Dieu Merci Amen",
